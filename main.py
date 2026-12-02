@@ -8,7 +8,7 @@ import os
 import sys
 from pathlib import Path
 
-ENTRY_TEXT = "One star. Constant noise from the neighbors, and the management's solution to weather is \"wait.\" Gravity is aggressive and non-negotiable. Local wildlife actively tries to eat you, and customer service is nonexistent. The ocean is salty and full of things with teeth. Also the sun is a fire hazard. Would not recommend for extended stays."
+ENTRY_TEXT = "One star. Gravity is non-negotiable, weather support just says 'wait', and the ocean is salty and full of teeth."
 
 
 def main() -> int:
